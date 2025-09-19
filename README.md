@@ -176,7 +176,4 @@ Feel free to DM me for a walkthrough or collaboration opportunities!
 Project Roadmap: https://github.com/users/uzumstanley/projects/2/views/1
 
 
-## 🙋‍♂️ Contact
-
-For questions or collaboration, open an issue or contact [uzumstanley](https://github.com/uzumstanley).
 
