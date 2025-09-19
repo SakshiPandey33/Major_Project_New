@@ -168,12 +168,6 @@ app/Database/       # Database schema
 app/model/          # Model training and conversion scripts
 ```
 
-Here is the youtube video link where i publish the demo of the system:  https://www.youtube.com/watch?v=YroGtcu9mrM
-
----
-Feel free to DM me for a walkthrough or collaboration opportunities!
-
-Project Roadmap: https://github.com/users/uzumstanley/projects/2/views/1
 
 
 
